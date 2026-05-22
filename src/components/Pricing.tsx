@@ -1,0 +1,135 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Check, Send, Zap, Star } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { WHATSAPP_LINK } from "@/lib/constants";
+
+const plans = [
+  {
+    name: "Catálogo Online",
+    price: "Sob consulta",
+    desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
+    features: [
+      "Catálogo interativo",
+      "Link direto WhatsApp",
+      "Categorias ilimitadas",
+      "Painel de controle básico",
+      "Hospedagem inclusa"
+    ],
+    popular: false,
+    cta: "QUERO MEU CATÁLOGO"
+  },
+  {
+    name: "Estrutura Premium",
+    price: "Mais Escolhido",
+    desc: "A solução completa para quem quer dominar o mercado local.",
+    features: [
+      "Site Institucional + Catálogo",
+      "Dashboard de Métricas Pro",
+      "Gestão de Estoque",
+      "Integração Google & Face",
+      "Suporte VIP 7 dias",
+      "Layout personalizado"
+    ],
+    popular: true,
+    cta: "QUERO ESTRUTURA COMPLETA"
+  },
+  {
+    name: "Combo Growth",
+    price: "Vendas Máximas",
+    desc: "Estrutura completa + Gestão de anúncios para explodir seus resultados.",
+    features: [
+      "Tudo do Plano Premium",
+      "Configuração Pixel/Ads",
+      "Primeira Campanha Inclusa",
+      "App Android (PWA)",
+      "Treinamento de Vendas WA",
+      "Análise de concorrência"
+    ],
+    popular: false,
+    cta: "QUERO ESCALAR AGORA"
+  }
+];
+
+export default function Pricing() {
+  return (
+    <section id="pricing" className="py-24 bg-mesh">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-4xl md:text-5xl font-headline mb-4">Escolha começar hoje.</h2>
+            <p className="text-brand-ice/60 max-w-2xl mx-auto">
+              Vagas limitadas para novos projetos este mês. Garanta sua estrutura agora.
+            </p>
+          </motion.div>
+        </div>
+
+        <div className="grid lg:grid-cols-3 gap-8">
+          {plans.map((plan, idx) => (
+            <motion.div
+              key={idx}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: idx * 0.1 }}
+              className={`relative flex flex-col p-10 rounded-[2.5rem] border-2 transition-all duration-500 ${
+                plan.popular 
+                  ? "bg-brand-blue border-brand-gold gold-glow scale-105 z-10" 
+                  : "glass border-white/5 hover:border-white/20"
+              }`}
+            >
+              {plan.popular && (
+                <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-brand-gold text-brand-blue font-bold px-6 py-1 rounded-full text-sm flex items-center gap-2">
+                  <Star className="w-4 h-4 fill-brand-blue" /> MAIS ESCOLHIDO
+                </div>
+              )}
+
+              <div className="mb-8">
+                <h3 className="text-2xl font-bold mb-2">{plan.name}</h3>
+                <p className="text-brand-ice/50 text-sm">{plan.desc}</p>
+              </div>
+
+              <div className="mb-10">
+                <p className="text-4xl font-headline font-extrabold text-brand-gold">{plan.price}</p>
+                <p className="text-xs text-brand-ice/40 mt-1 uppercase tracking-widest">Consulte parcelamento</p>
+              </div>
+
+              <ul className="space-y-4 mb-12 flex-grow">
+                {plan.features.map((feature, i) => (
+                  <li key={i} className="flex items-start gap-3 text-sm text-brand-ice/80 leading-relaxed">
+                    <Check className={`w-5 h-5 mt-0.5 shrink-0 ${plan.popular ? "text-brand-gold" : "text-brand-gold/60"}`} />
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+
+              <Button
+                asChild
+                className={`w-full py-8 text-lg font-extrabold rounded-2xl group transition-all ${
+                  plan.popular 
+                    ? "bg-brand-gold text-brand-blue hover:bg-brand-orange" 
+                    : "bg-white/10 text-white hover:bg-white/20"
+                }`}
+              >
+                <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                  {plan.cta} <Zap className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
+                </a>
+              </Button>
+            </motion.div>
+          ))}
+        </div>
+        
+        <div className="mt-16 text-center">
+          <p className="text-brand-ice/40 inline-flex items-center gap-2">
+            <Zap className="w-4 h-4 text-brand-gold" /> Aceitamos todos os cartões e parcelamento em até 12x
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}

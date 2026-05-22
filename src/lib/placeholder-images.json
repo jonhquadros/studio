@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-mockup",
+      "description": "Premium 3D Digital Mockup Dashboard",
+      "imageUrl": "https://picsum.photos/seed/agency-hero/800/600",
+      "imageHint": "digital dashboard mockup"
+    },
+    {
+      "id": "app-mockup",
+      "description": "Mobile App UI Design",
+      "imageUrl": "https://picsum.photos/seed/mobile-app/600/800",
+      "imageHint": "mobile app interface"
+    },
+    {
+      "id": "catalog-mockup",
+      "description": "Online Catalog Website",
+      "imageUrl": "https://picsum.photos/seed/catalog/800/600",
+      "imageHint": "ecommerce website catalog"
+    }
+  ]
 }

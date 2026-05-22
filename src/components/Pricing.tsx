@@ -42,7 +42,7 @@ const plans = [
     features: [
       "Tudo do Plano Premium",
       "Captação de Leads",
-      "Primeira Campanha Inclusa",
+      "Gestão de Tráfego Pago",
       "App Android (PWA)",
       "Treinamento de Vendas",
       "Análise de concorrência"

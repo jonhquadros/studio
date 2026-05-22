@@ -29,7 +29,12 @@ export default function Footer() {
             >
               <Instagram className="w-5 h-5" />
             </a>
-            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold/20 hover:text-brand-gold transition-all">
+            <a 
+              href={WHATSAPP_LINK} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold/20 hover:text-brand-gold transition-all"
+            >
               <svg 
                 xmlns="http://www.w3.org/2000/svg" 
                 width="20" 
@@ -68,7 +73,7 @@ export default function Footer() {
           <ul className="space-y-4 text-sm text-brand-ice/50">
             <li className="flex items-start gap-3">
               <Mail className="w-5 h-5 text-brand-gold shrink-0" />
-              <span>contato@threejdigital.com</span>
+              <span>agenciathreej@gmail.com</span>
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-brand-gold shrink-0" />

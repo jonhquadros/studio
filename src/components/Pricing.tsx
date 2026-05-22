@@ -11,11 +11,11 @@ const plans = [
     price: "Sob consulta",
     desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
     features: [
-      "Catálogo interativo",
-      "Link direto WhatsApp",
       "Categorias ilimitadas",
-      "Painel de controle básico",
-      "Hospedagem inclusa"
+      "Catálogo interativo",
+      "Hospedagem inclusa",
+      "Link direto WhatsApp",
+      "Painel de controle básico"
     ],
     popular: false,
     cta: "QUERO MEU CATÁLOGO"
@@ -25,12 +25,12 @@ const plans = [
     price: "Mais Escolhido",
     desc: "A solução completa para quem quer dominar o mercado local.",
     features: [
-      "Site Institucional + Catálogo",
       "Dashboard de Métricas Pro",
       "Gestão de Estoque",
       "Integração com Instagram & Facebook",
-      "Suporte VIP Incluso",
-      "Layout personalizado"
+      "Layout personalizado",
+      "Site Institucional + Catálogo",
+      "Suporte VIP Incluso"
     ],
     popular: true,
     cta: "QUERO ESTRUTURA COMPLETA"
@@ -40,12 +40,12 @@ const plans = [
     price: "Vendas Máximas",
     desc: "Estrutura completa + Gestão de anúncios para explodir seus resultados.",
     features: [
-      "Tudo do Plano Premium",
+      "Análise de concorrência",
+      "App Android (PWA)",
       "Captação de Leads",
       "Gestão de Tráfego Pago",
-      "App Android (PWA)",
       "Treinamento de Vendas",
-      "Análise de concorrência"
+      "Tudo do Plano Premium"
     ],
     popular: false,
     cta: "QUERO ESCALAR AGORA"

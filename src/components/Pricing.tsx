@@ -28,7 +28,7 @@ const plans = [
       "Site Institucional + Catálogo",
       "Dashboard de Métricas Pro",
       "Gestão de Estoque",
-      "Integração Google & Face",
+      "Integração com Instagram & Facebook",
       "Suporte VIP Incluso",
       "Layout personalizado"
     ],

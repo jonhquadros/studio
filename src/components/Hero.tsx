@@ -8,7 +8,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-mesh">
+    <section id="hero" className="relative min-h-screen flex items-center pt-24 pb-16 md:pb-0 overflow-hidden bg-mesh">
       {/* Background Orbs */}
       <div className="absolute top-1/4 -left-24 w-96 h-96 bg-brand-gold/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 -right-24 w-96 h-96 bg-brand-orange/10 rounded-full blur-[120px] pointer-events-none" />
@@ -18,8 +18,19 @@ export default function Hero() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="flex flex-col gap-6"
+          className="flex flex-col gap-6 items-center md:items-start text-center md:text-left"
         >
+          {/* Imagem Centralizada e Responsiva */}
+          <div className="relative w-full max-w-[280px] md:max-w-[320px] h-20 md:h-24 mb-2">
+            <Image 
+              src="https://i.ibb.co/ymFxQNH4/59ab8280-52d5-11f1-8d89-07197bc7803e.png" 
+              alt="Brand Visual" 
+              fill 
+              className="object-contain"
+              priority
+            />
+          </div>
+
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-gold/10 border border-brand-gold/20 text-brand-gold text-sm font-semibold w-fit">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-gold opacity-75"></span>
@@ -28,15 +39,15 @@ export default function Hero() {
             🔥 Estruturas Digitais que Vendem Todos os Dias
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-headline leading-[1.1] tracking-tight text-white">
+          <h1 className="text-4xl md:text-7xl font-headline leading-[1.1] tracking-tight text-white">
             Transformamos sua <span className="text-gradient-gold">presença digital</span> em resultados reais.
           </h1>
 
-          <p className="text-lg text-brand-ice/70 max-w-lg leading-relaxed">
+          <p className="text-base md:text-lg text-brand-ice/70 max-w-lg leading-relaxed">
             Criação de Sites, Aplicativos, Catálogos Online e Gestão de Tráfego Pago para empresas que querem vender mais pelo WhatsApp, Instagram e Google.
           </p>
 
-          <div className="grid grid-cols-2 gap-y-3 mt-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 mt-4 text-left w-full max-w-md md:max-w-none">
             {[
               "Sites Profissionais",
               "Catálogos Online",
@@ -45,16 +56,16 @@ export default function Hero() {
               "Integração WhatsApp",
             ].map((item) => (
               <div key={item} className="flex items-center gap-2 text-brand-ice/90">
-                <CheckCircle2 className="w-5 h-5 text-brand-gold" />
+                <CheckCircle2 className="w-5 h-5 text-brand-gold shrink-0" />
                 <span className="text-sm font-medium">{item}</span>
               </div>
             ))}
           </div>
 
-          <div className="flex flex-col sm:flex-row gap-4 mt-8">
+          <div className="flex flex-col sm:flex-row gap-4 mt-8 w-full sm:w-auto">
             <Button
               asChild
-              className="bg-brand-gold hover:bg-brand-orange text-brand-blue font-extrabold text-lg px-8 py-7 rounded-full transition-all hover:scale-105 active:scale-95 shadow-xl shadow-brand-gold/20"
+              className="bg-brand-gold hover:bg-brand-orange text-brand-blue font-extrabold text-lg px-8 py-7 rounded-full transition-all hover:scale-105 active:scale-95 shadow-xl shadow-brand-gold/20 w-full sm:w-auto"
             >
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
                 QUERO VENDER MAIS <ChevronRight className="ml-2 w-5 h-5" />
@@ -63,7 +74,7 @@ export default function Hero() {
             <Button
               asChild
               variant="outline"
-              className="border-white/20 hover:bg-white/5 text-white font-bold text-lg px-8 py-7 rounded-full"
+              className="border-white/20 hover:bg-white/5 text-white font-bold text-lg px-8 py-7 rounded-full w-full sm:w-auto"
             >
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
                 <MessageSquare className="mr-2 w-5 h-5" /> Falar no WhatsApp
@@ -71,18 +82,18 @@ export default function Hero() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-3 gap-4 mt-12 pt-10 border-t border-white/10">
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
-              <p className="text-4xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">+150</p>
-              <p className="text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Projetos</p>
+          <div className="grid grid-cols-3 gap-3 md:gap-4 mt-12 pt-10 border-t border-white/10 w-full">
+            <div className="p-3 md:p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
+              <p className="text-2xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">+150</p>
+              <p className="text-[8px] md:text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Projetos</p>
             </div>
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
-              <p className="text-4xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">+95%</p>
-              <p className="text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Satisfeitos</p>
+            <div className="p-3 md:p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
+              <p className="text-2xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">+95%</p>
+              <p className="text-[8px] md:text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Satisfeitos</p>
             </div>
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
-              <p className="text-4xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">24h</p>
-              <p className="text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Suporte</p>
+            <div className="p-3 md:p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
+              <p className="text-2xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">24h</p>
+              <p className="text-[8px] md:text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Suporte</p>
             </div>
           </div>
         </motion.div>

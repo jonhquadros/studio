@@ -1,7 +1,7 @@
 "use client";
 
 import { Rocket, Instagram, Send, Mail, MapPin } from "lucide-react";
-import { BRAND_NAME, WHATSAPP_LINK } from "@/lib/constants";
+import { BRAND_NAME, WHATSAPP_LINK, INSTAGRAM_LINK } from "@/lib/constants";
 import Link from "next/link";
 
 export default function Footer() {
@@ -21,7 +21,12 @@ export default function Footer() {
             Especialistas em transformar negócios locais em potências digitais através de sites, catálogos e tráfego pago.
           </p>
           <div className="flex gap-4">
-            <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold/20 hover:text-brand-gold transition-all">
+            <a 
+              href={INSTAGRAM_LINK} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold/20 hover:text-brand-gold transition-all"
+            >
               <Instagram className="w-5 h-5" />
             </a>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold/20 hover:text-brand-gold transition-all">

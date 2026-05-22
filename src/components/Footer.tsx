@@ -72,7 +72,7 @@ export default function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-brand-gold shrink-0" />
-              <span>Belém, PA - Brasil</span>
+              <span>Capanema, PA - Brasil</span>
             </li>
           </ul>
         </div>

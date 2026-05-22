@@ -20,8 +20,24 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="flex flex-col gap-6 items-center md:items-start text-center md:text-left"
         >
-          {/* Logo Circular e Grande - Otimizado para Mobile */}
-          <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full border-4 border-brand-gold p-1 bg-brand-blue/30 overflow-hidden mb-8 shadow-2xl shadow-brand-gold/30">
+          {/* Logo Circular e Grande com Animações Premium */}
+          <motion.div 
+            animate={{ 
+              y: [0, -15, 0],
+              rotate: [0, 1, 0, -1, 0]
+            }}
+            transition={{ 
+              duration: 6, 
+              repeat: Infinity, 
+              ease: "easeInOut" 
+            }}
+            whileHover={{ 
+              scale: 1.05,
+              rotate: 0,
+              boxShadow: "0 0 60px rgba(212, 175, 55, 0.5)"
+            }}
+            className="relative w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-brand-gold p-1 bg-brand-blue/30 overflow-hidden mb-10 shadow-2xl shadow-brand-gold/30 cursor-pointer transition-all duration-500"
+          >
             <Image 
               src="https://i.ibb.co/Dfdt8L6s/logo.png" 
               alt="Brand Visual" 
@@ -29,7 +45,7 @@ export default function Hero() {
               className="object-cover rounded-full"
               priority
             />
-          </div>
+          </motion.div>
 
           <h1 className="text-4xl md:text-7xl font-headline leading-[1.1] tracking-tight text-white">
             Transformamos sua <span className="text-gradient-gold">presença digital</span> em resultados reais.

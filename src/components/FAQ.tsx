@@ -15,7 +15,7 @@ const faqs = [
   },
   {
     q: "O acesso é imediato?",
-    a: "Após a aprovação do projeto, você recebe todos os links e acessos ao painel administrativo instantaneamente."
+    a: "Não. Cada projeto é desenvolvido de forma personalizada, conforme as necessidades de cada cliente. Após a aprovação do projeto, trabalhamos com um prazo mínimo de até 15 dias úteis para a entrega final da plataforma. 🚀"
   },
   {
     q: "Vocês dão suporte?",

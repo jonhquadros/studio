@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -77,15 +78,6 @@ export default function Hero() {
             >
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
                 QUERO VENDER MAIS <ChevronRight className="ml-2 w-5 h-5" />
-              </a>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="border-white/20 hover:bg-white/5 text-white font-bold text-lg px-8 py-7 rounded-full w-full sm:w-auto"
-            >
-              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-                <MessageSquare className="mr-2 w-5 h-5" /> Falar no WhatsApp
               </a>
             </Button>
           </div>

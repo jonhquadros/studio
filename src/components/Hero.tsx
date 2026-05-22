@@ -71,18 +71,18 @@ export default function Hero() {
             </Button>
           </div>
 
-          <div className="flex items-center gap-8 mt-12 pt-8 border-t border-white/10">
-            <div>
-              <p className="text-3xl font-headline font-bold text-brand-gold">+150</p>
-              <p className="text-xs text-brand-ice/50 uppercase tracking-widest">Projetos</p>
+          <div className="grid grid-cols-3 gap-4 mt-12 pt-10 border-t border-white/10">
+            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
+              <p className="text-4xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">+150</p>
+              <p className="text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Projetos</p>
             </div>
-            <div>
-              <p className="text-3xl font-headline font-bold text-brand-gold">+95%</p>
-              <p className="text-xs text-brand-ice/50 uppercase tracking-widest">Satisfeitos</p>
+            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
+              <p className="text-4xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">+95%</p>
+              <p className="text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Satisfeitos</p>
             </div>
-            <div>
-              <p className="text-3xl font-headline font-bold text-brand-gold">24h</p>
-              <p className="text-xs text-brand-ice/50 uppercase tracking-widest">Suporte</p>
+            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-brand-gold/10 hover:border-brand-gold/30 transition-all duration-300 group">
+              <p className="text-4xl md:text-5xl font-headline font-black text-brand-gold group-hover:scale-110 transition-transform origin-left">24h</p>
+              <p className="text-[10px] text-brand-ice/50 uppercase tracking-[0.2em] font-bold mt-1">Suporte</p>
             </div>
           </div>
         </motion.div>

@@ -31,7 +31,7 @@ const plans = [
       "Integração com Instagram & Facebook",
       "Layout personalizado",
       "Site Institucional + Catálogo",
-      "Suporte VIP Incluso"
+      "Suporte Incluso"
     ],
     popular: true,
     cta: "QUERO ESTRUTURA COMPLETA"

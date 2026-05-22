@@ -41,7 +41,7 @@ const plans = [
     desc: "Estrutura completa + Gestão de anúncios para explodir seus resultados.",
     features: [
       "Tudo do Plano Premium",
-      "Configuração Pixel/Ads",
+      "Captação de Leads",
       "Primeira Campanha Inclusa",
       "App Android (PWA)",
       "Treinamento de Vendas",

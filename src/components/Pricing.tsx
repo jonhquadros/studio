@@ -44,7 +44,7 @@ const plans = [
       "Configuração Pixel/Ads",
       "Primeira Campanha Inclusa",
       "App Android (PWA)",
-      "Treinamento de Vendas WA",
+      "Treinamento de Vendas",
       "Análise de concorrência"
     ],
     popular: false,

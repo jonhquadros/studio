@@ -41,7 +41,7 @@ const bonuses = [
   "Hospedagem inclusa",
   "Integração WhatsApp",
   "Integração Instagram",
-  "Atualizações básicas"
+  "Atualizações"
 ];
 
 export default function Services() {

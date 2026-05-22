@@ -2,6 +2,9 @@
 
 Esta é a landing page oficial da **THREE J DIGITAL AGENCY**, focada em transformar a presença digital de negócios locais em resultados reais através de Sites, Aplicativos, Catálogos Online e Gestão de Tráfego Pago.
 
+## 🔗 Repositório Oficial
+Você pode encontrar o código fonte atualizado em: [https://github.com/jonhquadros/threejdigital.git](https://github.com/jonhquadros/threejdigital.git)
+
 ## 🚀 Tecnologias Utilizadas
 
 - **Framework:** Next.js 15 (App Router)
@@ -19,19 +22,24 @@ Esta é a landing page oficial da **THREE J DIGITAL AGENCY**, focada em transfor
 
 ## 📦 Como rodar localmente
 
-1. Instale as dependências:
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/jonhquadros/threejdigital.git
+   ```
+
+2. Instale as dependências:
    ```bash
    npm install
    ```
 
-2. Configure suas variáveis de ambiente (se necessário) no arquivo `.env`.
+3. Configure suas variáveis de ambiente no arquivo `.env`.
 
-3. Inicie o servidor de desenvolvimento:
+4. Inicie o servidor de desenvolvimento:
    ```bash
    npm run dev
    ```
 
-4. Abra [http://localhost:9002](http://localhost:9002) no seu navegador.
+5. Abra [http://localhost:9002](http://localhost:9002) no seu navegador.
 
 ---
 

@@ -7,7 +7,7 @@ import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="bg-brand-black pt-24 pb-12 border-t border-white/5">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
         <div className="space-y-6">
           <Link href="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 bg-gradient-to-br from-brand-gold to-brand-orange rounded-xl flex items-center justify-center shadow-lg">
@@ -56,15 +56,6 @@ export default function Footer() {
             <li><a href="#services" className="hover:text-brand-gold transition-colors">Serviços</a></li>
             <li><a href="#pricing" className="hover:text-brand-gold transition-colors">Planos</a></li>
             <li><a href="#faq" className="hover:text-brand-gold transition-colors">FAQ</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 className="font-bold text-brand-ice mb-6 uppercase tracking-widest text-sm">Legal</h4>
-          <ul className="space-y-4 text-sm text-brand-ice/50">
-            <li><Link href="#" className="hover:text-brand-gold transition-colors">Termos de Uso</Link></li>
-            <li><Link href="#" className="hover:text-brand-gold transition-colors">Política de Privacidade</Link></li>
-            <li><Link href="#" className="hover:text-brand-gold transition-colors">Cookies</Link></li>
           </ul>
         </div>
 

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { motion } from "framer-motion";
@@ -40,7 +39,7 @@ export default function Hero() {
             className="relative w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-brand-gold p-1 bg-brand-blue/30 overflow-hidden mb-10 shadow-2xl shadow-brand-gold/30 cursor-pointer transition-all duration-500"
           >
             <Image 
-              src="https://i.ibb.co/Dfdt8L6s/logo.png" 
+              src="https://i.ibb.co/MDrZpz4z/02.jpg" 
               alt="Brand Visual" 
               fill 
               className="object-cover rounded-full"

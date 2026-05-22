@@ -129,26 +129,27 @@ export default function Pricing() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="glass px-8 py-6 rounded-3xl border-white/10 flex flex-col md:flex-row items-center gap-6 md:gap-12"
+            className="glass px-6 py-10 md:px-12 md:py-8 rounded-[2.5rem] border-white/10 flex flex-col md:flex-row items-center gap-10 md:gap-16 w-full max-w-4xl"
           >
-            <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center">
-                <Wallet className="text-brand-gold w-6 h-6" />
+            <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
+              <div className="w-14 h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center shrink-0">
+                <Wallet className="text-brand-gold w-7 h-7" />
               </div>
-              <div className="text-left">
-                <p className="text-brand-ice font-bold">Pagamento Facilitado</p>
+              <div className="space-y-1">
+                <p className="text-brand-ice font-bold text-lg">Pagamento Facilitado</p>
                 <p className="text-brand-ice/50 text-sm">Aceitamos todas as formas de pagamento</p>
               </div>
             </div>
 
-            <div className="hidden md:block w-px h-12 bg-white/10" />
+            <div className="hidden md:block w-px h-16 bg-white/10" />
+            <div className="md:hidden w-2/3 h-px bg-white/5" />
 
-            <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center">
-                <CreditCard className="text-brand-gold w-6 h-6" />
+            <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
+              <div className="w-14 h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center shrink-0">
+                <CreditCard className="text-brand-gold w-7 h-7" />
               </div>
-              <div className="text-left">
-                <p className="text-brand-ice font-bold">Parcelamento em até 12x</p>
+              <div className="space-y-1">
+                <p className="text-brand-ice font-bold text-lg">Parcelamento em até 12x</p>
                 <p className="text-brand-ice/50 text-sm">No cartão com as melhores taxas</p>
               </div>
             </div>

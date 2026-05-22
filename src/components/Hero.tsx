@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -44,6 +45,7 @@ export default function Hero() {
               fill 
               className="object-cover rounded-full"
               priority
+              sizes="(max-width: 768px) 256px, 320px"
             />
           </motion.div>
 

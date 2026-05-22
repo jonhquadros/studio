@@ -27,13 +27,13 @@
     {
       "id": "ana-oliveira",
       "description": "Ana Oliveira - CEO Loja de Roupas",
-      "imageUrl": "https://picsum.photos/seed/clothing/100/100",
+      "imageUrl": "https://i.ibb.co/MDrZpz4z/02.jpg",
       "imageHint": "woman profile"
     },
     {
       "id": "ricardo-souza",
       "description": "Ricardo Souza - Dono de Barbearia",
-      "imageUrl": "https://picsum.photos/seed/barber/100/100",
+      "imageUrl": "https://picsum.photos/seed/ricardo-souza-new/100/100",
       "imageHint": "man profile"
     }
   ]

@@ -1,30 +1,35 @@
+
 "use client";
 
 import { motion } from "framer-motion";
 import { Star, Quote, CheckCircle2 } from "lucide-react";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const testimonials = [
   {
     name: "Carlos Silva",
     role: "Proprietário de Restaurante",
-    image: "https://picsum.photos/seed/restaurant/100/100",
+    image: PlaceHolderImages.find(img => img.id === "carlos-silva")?.imageUrl || "https://picsum.photos/seed/carlos/100/100",
     text: "O catálogo online transformou meu WhatsApp. Paramos de responder dúvidas básicas e focamos só em preparar os pedidos.",
-    results: "+40% de vendas"
+    results: "+40% de vendas",
+    hint: PlaceHolderImages.find(img => img.id === "carlos-silva")?.imageHint
   },
   {
     name: "Ana Oliveira",
     role: "CEO Loja de Roupas",
-    image: "https://picsum.photos/seed/clothing/100/100",
+    image: PlaceHolderImages.find(img => img.id === "ana-oliveira")?.imageUrl || "https://picsum.photos/seed/clothing/100/100",
     text: "A gestão de tráfego trouxe o público certo. O site carrega instantaneamente e a conversão é altíssima.",
-    results: "ROI de 6.5x"
+    results: "ROI de 6.5x",
+    hint: PlaceHolderImages.find(img => img.id === "ana-oliveira")?.imageHint
   },
   {
     name: "Ricardo Souza",
     role: "Dono de Barbearia",
-    image: "https://picsum.photos/seed/barber/100/100",
+    image: PlaceHolderImages.find(img => img.id === "ricardo-souza")?.imageUrl || "https://picsum.photos/seed/barber/100/100",
     text: "Autoridade total. Meus clientes agendam direto pelo site agora, liberando o tempo da nossa recepção.",
-    results: "95% Satisfação"
+    results: "95% Satisfação",
+    hint: PlaceHolderImages.find(img => img.id === "ricardo-souza")?.imageHint
   }
 ];
 
@@ -55,7 +60,13 @@ export default function SocialProof() {
               
               <div className="flex items-center gap-4 border-t border-white/10 pt-6">
                 <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-brand-gold/30">
-                  <Image src={t.image} alt={t.name} fill className="object-cover" />
+                  <Image 
+                    src={t.image} 
+                    alt={t.name} 
+                    fill 
+                    className="object-cover"
+                    data-ai-hint={t.hint}
+                  />
                 </div>
                 <div>
                   <p className="font-bold text-brand-ice text-sm">{t.name}</p>

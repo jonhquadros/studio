@@ -17,6 +17,24 @@
       "description": "Online Catalog Website",
       "imageUrl": "https://picsum.photos/seed/catalog/800/600",
       "imageHint": "ecommerce website catalog"
+    },
+    {
+      "id": "carlos-silva",
+      "description": "Carlos Silva - Proprietário de Restaurante",
+      "imageUrl": "https://picsum.photos/seed/carlos-v2/100/100",
+      "imageHint": "man profile"
+    },
+    {
+      "id": "ana-oliveira",
+      "description": "Ana Oliveira - CEO Loja de Roupas",
+      "imageUrl": "https://picsum.photos/seed/clothing/100/100",
+      "imageHint": "woman profile"
+    },
+    {
+      "id": "ricardo-souza",
+      "description": "Ricardo Souza - Dono de Barbearia",
+      "imageUrl": "https://picsum.photos/seed/barber/100/100",
+      "imageHint": "man profile"
     }
   ]
 }

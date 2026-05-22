@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Check, Send, Zap, Star } from "lucide-react";
+import { Check, Send, Zap, Star, CreditCard, Wallet } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WHATSAPP_LINK } from "@/lib/constants";
 
@@ -63,8 +63,8 @@ export default function Pricing() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-headline mb-4">Escolha começar hoje.</h2>
-            <p className="text-brand-ice/60 max-w-2xl mx-auto">
-              Vagas limitadas para novos projetos este mês. Garanta sua estrutura agora.
+            <p className="text-brand-ice/60 max-w-2xl mx-auto text-lg leading-relaxed">
+              Vagas limitadas para novos projetos este mês. Garanta sua estrutura agora e transforme seu atendimento.
             </p>
           </motion.div>
         </div>
@@ -96,7 +96,7 @@ export default function Pricing() {
 
               <div className="mb-10">
                 <p className="text-4xl font-headline font-extrabold text-brand-gold">{plan.price}</p>
-                <p className="text-xs text-brand-ice/40 mt-1 uppercase tracking-widest">Consulte parcelamento</p>
+                <p className="text-xs text-brand-ice/40 mt-1 uppercase tracking-widest">Consulte condições</p>
               </div>
 
               <ul className="space-y-4 mb-12 flex-grow">
@@ -124,10 +124,35 @@ export default function Pricing() {
           ))}
         </div>
         
-        <div className="mt-16 text-center">
-          <p className="text-brand-ice/40 inline-flex items-center gap-2">
-            <Zap className="w-4 h-4 text-brand-gold" /> Aceitamos todos os cartões e parcelamento em até 12x
-          </p>
+        <div className="mt-20 flex justify-center">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="glass px-8 py-6 rounded-3xl border-white/10 flex flex-col md:flex-row items-center gap-6 md:gap-12"
+          >
+            <div className="flex items-center gap-4">
+              <div className="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center">
+                <Wallet className="text-brand-gold w-6 h-6" />
+              </div>
+              <div className="text-left">
+                <p className="text-brand-ice font-bold">Pagamento Facilitado</p>
+                <p className="text-brand-ice/50 text-sm">Aceitamos todas as formas de pagamento</p>
+              </div>
+            </div>
+
+            <div className="hidden md:block w-px h-12 bg-white/10" />
+
+            <div className="flex items-center gap-4">
+              <div className="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center">
+                <CreditCard className="text-brand-gold w-6 h-6" />
+              </div>
+              <div className="text-left">
+                <p className="text-brand-ice font-bold">Parcelamento em até 12x</p>
+                <p className="text-brand-ice/50 text-sm">No cartão com as melhores taxas</p>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </div>
     </section>

@@ -26,7 +26,7 @@ const plans = [
     price: "Mais Escolhido",
     desc: "A solução completa para quem quer dominar o mercado local.",
     features: [
-      "Dashboard de Métricas Pro",
+      "Dashboard de Métricas Personalizadas",
       "Gestão de Estoque",
       "Integração com Instagram & Facebook",
       "Layout personalizado",

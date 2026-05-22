@@ -21,7 +21,7 @@ export default function Guarantee() {
           
           <h2 className="text-4xl md:text-5xl font-headline mb-6">Garantia de Satisfação</h2>
           <p className="text-xl text-brand-ice/80 leading-relaxed mb-10 max-w-2xl mx-auto">
-            Nosso compromisso é entregar uma estrutura profissional e funcional para seu negócio vender mais. Oferecemos <span className="text-brand-gold font-bold">7 dias de suporte prioritário</span> total após a entrega do seu projeto.
+            Nosso compromisso é entregar uma estrutura profissional e funcional para seu negócio vender mais. Oferecemos <span className="text-brand-gold font-bold">suporte especializado</span> total após a entrega do seu projeto para garantir seu sucesso.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-8 border-t border-white/10 pt-10">

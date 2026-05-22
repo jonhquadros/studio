@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: "Vocês dão suporte?",
-    a: "Sim! Oferecemos 7 dias de suporte prioritário pós-entrega para garantir que você saiba usar 100% da ferramenta."
+    a: "Sim! Oferecemos suporte em todos os planos para garantir que você saiba usar 100% da ferramenta."
   },
   {
     q: "Funciona no celular?",

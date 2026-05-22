@@ -29,7 +29,7 @@ const plans = [
       "Dashboard de Métricas Pro",
       "Gestão de Estoque",
       "Integração Google & Face",
-      "Suporte VIP 7 dias",
+      "Suporte VIP Incluso",
       "Layout personalizado"
     ],
     popular: true,

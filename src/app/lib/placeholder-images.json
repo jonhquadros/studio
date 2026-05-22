@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-mockup",
+      "description": "Premium 3D Digital Mockup Dashboard",
+      "imageUrl": "https://picsum.photos/seed/agency-hero/800/600",
+      "imageHint": "digital dashboard mockup"
+    },
+    {
+      "id": "app-mockup",
+      "description": "Mobile App UI Design",
+      "imageUrl": "https://picsum.photos/seed/mobile-app/600/800",
+      "imageHint": "mobile app interface"
+    },
+    {
+      "id": "catalog-mockup",
+      "description": "Online Catalog Website",
+      "imageUrl": "https://picsum.photos/seed/catalog/800/600",
+      "imageHint": "ecommerce website catalog"
+    },
+    {
+      "id": "carlos-silva",
+      "description": "Carlos Silva - Proprietário de Restaurante",
+      "imageUrl": "https://i.ibb.co/NnVcNSLR/01.jpg",
+      "imageHint": "man profile"
+    },
+    {
+      "id": "ana-oliveira",
+      "description": "Ana Oliveira - CEO Loja de Roupas",
+      "imageUrl": "https://i.ibb.co/MDrZpz4z/02.jpg",
+      "imageHint": "woman profile"
+    },
+    {
+      "id": "ricardo-souza",
+      "description": "Ricardo Souza - Dono de Barbearia",
+      "imageUrl": "https://picsum.photos/seed/barber/100/100",
+      "imageHint": "man profile"
+    }
+  ]
+}

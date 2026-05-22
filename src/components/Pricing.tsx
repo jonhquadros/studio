@@ -42,7 +42,7 @@ const plans = [
     desc: "Estrutura completa + Gestão de anúncios para explodir seus resultados.",
     features: [
       "Análise de concorrência",
-      "App Android (PWA)",
+      "App Android/iOS (PWA)",
       "Captação de Leads",
       "Gestão de Tráfego Pago",
       "Treinamento de Vendas",

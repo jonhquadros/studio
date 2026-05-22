@@ -11,11 +11,12 @@ const plans = [
     price: "Sob consulta",
     desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
     features: [
-      "Categorias ilimitadas",
       "Catálogo interativo",
+      "Categorias ilimitadas",
       "Hospedagem inclusa",
       "Link direto WhatsApp",
-      "Painel de controle básico"
+      "Painel de controle básico",
+      "Suporte incluso"
     ],
     popular: false,
     cta: "QUERO MEU CATÁLOGO"

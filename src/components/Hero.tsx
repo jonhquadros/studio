@@ -31,14 +31,6 @@ export default function Hero() {
             />
           </div>
 
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-gold/10 border border-brand-gold/20 text-brand-gold text-sm font-semibold w-fit">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-gold opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-gold"></span>
-            </span>
-            🔥 Estruturas Digitais que Vendem Todos os Dias
-          </div>
-
           <h1 className="text-4xl md:text-7xl font-headline leading-[1.1] tracking-tight text-white">
             Transformamos sua <span className="text-gradient-gold">presença digital</span> em resultados reais.
           </h1>
@@ -140,7 +132,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">Novo Lead WhatsApp</p>
-                  <p className="text-xs text-brand-ice/60">\"Olá, quero meu projeto!\"</p>
+                  <p className="text-xs text-brand-ice/60">"Olá, quero meu projeto!"</p>
                 </div>
               </div>
             </motion.div>

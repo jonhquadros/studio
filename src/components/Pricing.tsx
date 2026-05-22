@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -80,7 +81,7 @@ export default function Pricing() {
               transition={{ delay: idx * 0.1 }}
               className={`relative flex flex-col p-10 rounded-[2.5rem] border-2 transition-all duration-500 ${
                 plan.popular 
-                  ? "bg-brand-blue border-brand-gold gold-glow scale-105 z-10" 
+                  ? "bg-brand-blue border-brand-gold gold-glow md:scale-105 z-10" 
                   : "glass border-white/5 hover:border-white/20"
               }`}
             >

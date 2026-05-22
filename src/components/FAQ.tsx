@@ -11,7 +11,7 @@ import { motion } from "framer-motion";
 const faqs = [
   {
     q: "Como funciona?",
-    a: "Nós analisamos seu negócio, criamos a estrutura visual (site/catálogo), configuramos as integrações e entregamos tudo pronto para você usar em até 7 dias úteis."
+    a: "Nós analisamos seu negócio, criamos a estrutura visual (site/catálogo), configuramos as integrações e entregamos tudo pronto para você usar em até 15 dias úteis."
   },
   {
     q: "O acesso é imediato?",

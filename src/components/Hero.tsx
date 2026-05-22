@@ -20,13 +20,13 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="flex flex-col gap-6 items-center md:items-start text-center md:text-left"
         >
-          {/* Imagem Centralizada e Responsiva */}
-          <div className="relative w-full max-w-[280px] md:max-w-[320px] h-20 md:h-24 mb-2">
+          {/* Logo Circular e Grande */}
+          <div className="relative w-40 h-40 md:w-56 md:h-56 rounded-full border-4 border-brand-gold p-1 bg-brand-blue/30 overflow-hidden mb-6 shadow-2xl shadow-brand-gold/30">
             <Image 
               src="https://i.ibb.co/Dfdt8L6s/logo.png" 
               alt="Brand Visual" 
               fill 
-              className="object-contain"
+              className="object-cover rounded-full"
               priority
             />
           </div>

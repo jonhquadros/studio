@@ -1,6 +1,6 @@
 "use client";
 
-import { Rocket, Instagram, Send, Mail, MapPin } from "lucide-react";
+import { Rocket, Instagram, Mail, MapPin } from "lucide-react";
 import { BRAND_NAME, WHATSAPP_LINK, INSTAGRAM_LINK } from "@/lib/constants";
 import Link from "next/link";
 
@@ -80,9 +80,6 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto px-6 border-t border-white/5 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-brand-ice/30 text-xs">
         <p>© 2026 {BRAND_NAME} — Todos os direitos reservados.</p>
-        <div className="flex gap-6">
-          <span>Desenvolvido com ❤️ para empreendedores</span>
-        </div>
       </div>
     </footer>
   );

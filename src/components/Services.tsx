@@ -37,7 +37,7 @@ const services = [
 ];
 
 const bonuses = [
-  "Suporte pós-entrega",
+  "Suporte",
   "Hospedagem inclusa",
   "Integração WhatsApp",
   "Integração Instagram",

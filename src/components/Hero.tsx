@@ -23,7 +23,7 @@ export default function Hero() {
           {/* Imagem Centralizada e Responsiva */}
           <div className="relative w-full max-w-[280px] md:max-w-[320px] h-20 md:h-24 mb-2">
             <Image 
-              src="https://i.ibb.co/ymFxQNH4/59ab8280-52d5-11f1-8d89-07197bc7803e.png" 
+              src="https://i.ibb.co/Dfdt8L6s/logo.png" 
               alt="Brand Visual" 
               fill 
               className="object-contain"
@@ -140,7 +140,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">Novo Lead WhatsApp</p>
-                  <p className="text-xs text-brand-ice/60">"Olá, quero meu projeto!"</p>
+                  <p className="text-xs text-brand-ice/60">\"Olá, quero meu projeto!\"</p>
                 </div>
               </div>
             </motion.div>

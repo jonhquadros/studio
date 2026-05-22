@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Globe, BookOpen, TrendingUp, Cpu, Android, Rocket, Gift } from "lucide-react";
+import { Globe, BookOpen, TrendingUp, Cpu, Smartphone, Rocket, Gift } from "lucide-react";
 
 const services = [
   {
@@ -25,7 +25,7 @@ const services = [
     desc: "Gerencie produtos, preços e pedidos em um painel intuitivo e exclusivo."
   },
   {
-    icon: <Android className="w-10 h-10" />,
+    icon: <Smartphone className="w-10 h-10" />,
     title: "Aplicativo Android",
     desc: "Tenha seu próprio app na Play Store para fidelizar seus clientes."
   },

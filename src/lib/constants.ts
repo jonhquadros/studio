@@ -2,7 +2,6 @@ export const WHATSAPP_LINK = "https://wa.me/559185719332?text=Olá! Quero transf
 
 export const NAV_LINKS = [
   { label: "Início", href: "#hero" },
-  { label: "O Problema", href: "#pain" },
   { label: "Serviços", href: "#services" },
   { label: "Estratégia IA", href: "#ai-architect" },
   { label: "Planos", href: "#pricing" },

@@ -114,12 +114,12 @@ export default function AIArchitect() {
 
               <Button 
                 disabled={loading}
-                className="w-full bg-brand-gold hover:bg-brand-orange text-brand-blue font-black py-8 text-lg md:text-xl rounded-2xl group shadow-lg shadow-brand-gold/20"
+                className="w-full bg-brand-gold hover:bg-brand-orange text-brand-blue font-black py-6 md:py-8 text-base md:text-xl rounded-2xl group shadow-lg shadow-brand-gold/20"
               >
                 {loading ? (
-                  <><Loader2 className="mr-2 h-6 w-6 animate-spin" /> Gerando sua estratégia...</>
+                  <><Loader2 className="mr-2 h-5 w-5 md:h-6 md:w-6 animate-spin" /> Gerando sua estratégia...</>
                 ) : (
-                  <><Sparkles className="mr-2 h-6 w-6 group-hover:rotate-12 transition-transform" /> GERAR ESTRATÉGIA AGORA</>
+                  <><Sparkles className="mr-2 h-5 w-5 md:h-6 md:w-6 group-hover:rotate-12 transition-transform" /> GERAR ESTRATÉGIA AGORA</>
                 )}
               </Button>
             </form>
@@ -182,10 +182,10 @@ export default function AIArchitect() {
 
               <Button 
                 asChild
-                className="w-full py-8 md:py-10 bg-brand-gold text-brand-blue font-black text-xl md:text-2xl hover:bg-brand-orange shadow-2xl shadow-brand-gold/30 rounded-2xl"
+                className="w-full py-6 md:py-10 bg-brand-gold text-brand-blue font-black text-lg md:text-2xl hover:bg-brand-orange shadow-2xl shadow-brand-gold/30 rounded-2xl"
               >
                 <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3">
-                  ATIVAR ESTRATÉGIA AGORA <Send className="w-6 h-6 animate-pulse" />
+                  ATIVAR ESTRATÉGIA AGORA <Send className="w-5 h-5 md:w-6 md:h-6 animate-pulse" />
                 </a>
               </Button>
             </div>

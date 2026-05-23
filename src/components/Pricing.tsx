@@ -56,22 +56,22 @@ const plans = [
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="py-24 bg-mesh">
+    <section id="pricing" className="py-20 md:py-32 bg-mesh">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12 md:mb-20">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-headline mb-4">Escolha começar hoje.</h2>
-            <p className="text-brand-ice/60 max-w-2xl mx-auto text-lg leading-relaxed">
+            <h2 className="text-3xl md:text-5xl font-headline mb-4 leading-tight">Escolha começar hoje.</h2>
+            <p className="text-brand-ice/60 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
               Vagas limitadas para novos projetos este mês. Garanta sua estrutura agora e transforme seu atendimento.
             </p>
           </motion.div>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-6 md:gap-8">
           {plans.map((plan, idx) => (
             <motion.div
               key={idx}
@@ -79,32 +79,32 @@ export default function Pricing() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className={`relative flex flex-col p-10 rounded-[2.5rem] border-2 transition-all duration-500 ${
+              className={`relative flex flex-col p-8 md:p-10 rounded-[2rem] md:rounded-[2.5rem] border-2 transition-all duration-500 ${
                 plan.popular 
-                  ? "bg-brand-blue border-brand-gold gold-glow md:scale-105 z-10" 
+                  ? "bg-brand-blue border-brand-gold gold-glow lg:scale-105 z-10" 
                   : "glass border-white/5 hover:border-white/20"
               }`}
             >
               {plan.popular && (
-                <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-brand-gold text-brand-blue font-bold px-6 py-1 rounded-full text-sm flex items-center gap-2">
-                  <Star className="w-4 h-4 fill-brand-blue" /> MAIS ESCOLHIDO
+                <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-brand-gold text-brand-blue font-bold px-6 py-1.5 rounded-full text-[10px] md:text-xs flex items-center gap-2 whitespace-nowrap shadow-lg">
+                  <Star className="w-3 h-3 md:w-4 md:h-4 fill-brand-blue" /> MAIS ESCOLHIDO
                 </div>
               )}
 
-              <div className="mb-8">
-                <h3 className="text-2xl font-bold mb-2">{plan.name}</h3>
-                <p className="text-brand-ice/50 text-sm">{plan.desc}</p>
+              <div className="mb-6 md:mb-8">
+                <h3 className="text-xl md:text-2xl font-bold mb-2">{plan.name}</h3>
+                <p className="text-brand-ice/50 text-sm leading-relaxed">{plan.desc}</p>
               </div>
 
-              <div className="mb-10">
-                <p className="text-4xl font-headline font-extrabold text-brand-gold">{plan.price}</p>
-                <p className="text-xs text-brand-ice/40 mt-1 uppercase tracking-widest">Consulte condições</p>
+              <div className="mb-8 md:mb-10">
+                <p className="text-3xl md:text-4xl font-headline font-extrabold text-brand-gold">{plan.price}</p>
+                <p className="text-[10px] md:text-xs text-brand-ice/40 mt-1 uppercase tracking-widest font-bold">Consulte condições</p>
               </div>
 
-              <ul className="space-y-4 mb-12 flex-grow">
+              <ul className="space-y-3 md:space-y-4 mb-8 md:mb-12 flex-grow">
                 {plan.features.map((feature, i) => (
-                  <li key={i} className="flex items-start gap-3 text-sm text-brand-ice/80 leading-relaxed">
-                    <Check className={`w-5 h-5 mt-0.5 shrink-0 ${plan.popular ? "text-brand-gold" : "text-brand-gold/60"}`} />
+                  <li key={i} className="flex items-start gap-3 text-xs md:text-sm text-brand-ice/80 leading-relaxed">
+                    <Check className={`w-4 h-4 md:w-5 md:h-5 mt-0.5 shrink-0 ${plan.popular ? "text-brand-gold" : "text-brand-gold/60"}`} />
                     {feature}
                   </li>
                 ))}
@@ -112,34 +112,34 @@ export default function Pricing() {
 
               <Button
                 asChild
-                className={`w-full py-8 text-lg font-extrabold rounded-2xl group transition-all ${
+                className={`w-full py-6 md:py-8 text-sm md:text-lg font-extrabold rounded-2xl group transition-all shadow-xl ${
                   plan.popular 
-                    ? "bg-brand-gold text-brand-blue hover:bg-brand-orange" 
+                    ? "bg-brand-gold text-brand-blue hover:bg-brand-orange shadow-brand-gold/20" 
                     : "bg-white/10 text-white hover:bg-white/20"
                 }`}
               >
                 <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-                  {plan.cta} <Zap className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
+                  {plan.cta} <Zap className="ml-2 w-4 h-4 md:w-5 md:h-5 group-hover:scale-110 transition-transform" />
                 </a>
               </Button>
             </motion.div>
           ))}
         </div>
         
-        <div className="mt-20 flex justify-center">
+        <div className="mt-16 md:mt-24 flex justify-center">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="glass px-6 py-10 md:px-12 md:py-8 rounded-[2.5rem] border-white/10 flex flex-col md:flex-row items-center gap-10 md:gap-16 w-full max-w-4xl"
+            className="glass px-6 py-10 md:px-12 md:py-8 rounded-[2rem] md:rounded-[2.5rem] border-white/10 flex flex-col md:flex-row items-center gap-8 md:gap-16 w-full max-w-4xl"
           >
             <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
-              <div className="w-14 h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center shrink-0">
-                <Wallet className="text-brand-gold w-7 h-7" />
+              <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center shrink-0">
+                <Wallet className="text-brand-gold w-6 h-6 md:w-7 md:h-7" />
               </div>
               <div className="space-y-1">
-                <p className="text-brand-ice font-bold text-lg">Pagamento Facilitado</p>
-                <p className="text-brand-ice/50 text-sm">Aceitamos todas as formas de pagamento</p>
+                <p className="text-brand-ice font-bold text-base md:text-lg">Pagamento Facilitado</p>
+                <p className="text-brand-ice/50 text-xs md:text-sm">Aceitamos todas as formas de pagamento</p>
               </div>
             </div>
 
@@ -147,12 +147,12 @@ export default function Pricing() {
             <div className="md:hidden w-2/3 h-px bg-white/5" />
 
             <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left w-full md:w-auto">
-              <div className="w-14 h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center shrink-0">
-                <CreditCard className="text-brand-gold w-7 h-7" />
+              <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center shrink-0">
+                <CreditCard className="text-brand-gold w-6 h-6 md:w-7 md:h-7" />
               </div>
               <div className="space-y-1">
-                <p className="text-brand-ice font-bold text-lg">Parcelamento em até 12x</p>
-                <p className="text-brand-ice/50 text-sm">No cartão com as melhores taxas</p>
+                <p className="text-brand-ice font-bold text-base md:text-lg">Parcelamento em até 12x</p>
+                <p className="text-brand-ice/50 text-xs md:text-sm">No cartão com as melhores taxas</p>
               </div>
             </div>
           </motion.div>

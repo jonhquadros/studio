@@ -10,7 +10,7 @@ const benefits = [
   { icon: <MessageCircle className="w-5 h-5 md:w-6 md:h-6" />, text: "Botão WhatsApp" },
   { icon: <Instagram className="w-5 h-5 md:w-6 md:h-6" />, text: "INTEGRAÇÃO INSTAGRAM" },
   { icon: <Settings className="w-5 h-5 md:w-6 md:h-6" />, text: "Gestão fácil" },
-  { icon: <Zap className="w-5 h-5 md:w-6 md:h-6" />, text: "Layout veloz" },
+  { icon: <Zap className="w-5 h-5 md:w-6 md:h-6" />, text: "LAYOUT PERSONALIZADO" },
   { icon: <BarChart className="w-5 h-5 md:w-6 md:h-6" />, text: "Painel ADM" },
   { icon: <Smartphone className="w-5 h-5 md:w-6 md:h-6" />, text: "Mobile & PC" },
 ];

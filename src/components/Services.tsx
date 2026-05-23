@@ -26,7 +26,7 @@ const services = [
   },
   {
     icon: <Smartphone className="w-10 h-10" />,
-    title: "Aplicativo Android",
+    title: "Aplicativo Android/iOS",
     desc: "Tenha seu próprio app para fidelizar seus clientes."
   },
   {

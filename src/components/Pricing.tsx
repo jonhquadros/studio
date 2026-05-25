@@ -117,16 +117,16 @@ export default function Pricing() {
 
               <div className="mb-8 md:mb-10">
                 {plan.monthly ? (
-                  <div className="space-y-1">
-                    <p className="text-[10px] md:text-xs text-brand-ice/40 uppercase tracking-widest font-bold mb-1">Implantação:</p>
-                    <div className="flex items-baseline gap-1.5 flex-wrap">
-                      <span className="text-2xl md:text-4xl lg:text-5xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</span>
-                      <span className="text-xs md:text-lg text-brand-gold/80 font-bold uppercase tracking-tighter">
+                  <div className="flex flex-col gap-2">
+                    <p className="text-[10px] md:text-xs text-brand-ice/40 uppercase tracking-widest font-bold">Implantação:</p>
+                    <div className="flex flex-col gap-3">
+                      <span className="text-4xl md:text-5xl lg:text-6xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</span>
+                      <span className="text-lg md:text-xl lg:text-2xl text-brand-gold font-bold uppercase tracking-tighter">
                         {plan.monthly}
                       </span>
                     </div>
                     {plan.installment && (
-                      <p className="text-[10px] md:text-xs text-brand-ice/60 font-medium italic">{plan.installment}</p>
+                      <p className="text-[10px] md:text-xs text-brand-ice/40 font-medium italic mt-1">{plan.installment}</p>
                     )}
                   </div>
                 ) : (

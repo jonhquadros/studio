@@ -6,10 +6,25 @@ import { Check, Zap, Star, CreditCard, Wallet } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WHATSAPP_LINK } from "@/lib/constants";
 
-const plans = [
+interface Plan {
+  name: string;
+  badge?: string;
+  price: string;
+  monthly?: string;
+  installment?: string;
+  desc: string;
+  features: string[];
+  popular: boolean;
+  cta: string;
+}
+
+const plans: Plan[] = [
   {
     name: "Catálogo Online",
-    price: "Sob consulta",
+    badge: "ENTRADA",
+    price: "R$ 297",
+    monthly: "+ R$ 97/mês",
+    installment: "ou 3x de R$ 99 (implantação)",
     desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
     features: [
       "Catálogo interativo",
@@ -24,7 +39,7 @@ const plans = [
   },
   {
     name: "Estrutura Premium",
-    price: "Mais Escolhido",
+    price: "Sob consulta",
     desc: "A solução completa para quem quer dominar o mercado local.",
     features: [
       "Dashboard de Métricas Personalizadas",
@@ -92,13 +107,30 @@ export default function Pricing() {
               )}
 
               <div className="mb-6 md:mb-8">
-                <h3 className="text-xl md:text-2xl font-bold mb-2">{plan.name}</h3>
+                <h3 className="text-xl md:text-2xl font-bold mb-1">{plan.name}</h3>
+                {plan.badge && (
+                  <div className="inline-block bg-brand-gold/10 text-brand-gold text-[10px] font-bold px-2 py-0.5 rounded-full mb-3 border border-brand-gold/20">
+                    {plan.badge}
+                  </div>
+                )}
                 <p className="text-brand-ice/50 text-sm leading-relaxed">{plan.desc}</p>
               </div>
 
               <div className="mb-8 md:mb-10">
-                <p className="text-3xl md:text-4xl lg:text-5xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</p>
-                <p className="text-[10px] md:text-xs text-brand-ice/40 mt-1 uppercase tracking-widest font-bold">Consulte condições</p>
+                {plan.monthly ? (
+                  <div className="space-y-1">
+                    <div className="flex items-baseline gap-1 flex-wrap">
+                      <span className="text-2xl md:text-4xl lg:text-5xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</span>
+                      <span className="text-sm md:text-xl text-brand-gold/80 font-bold">{plan.monthly}</span>
+                    </div>
+                    {plan.installment && (
+                      <p className="text-[10px] md:text-xs text-brand-ice/60 font-medium italic">{plan.installment}</p>
+                    )}
+                  </div>
+                ) : (
+                  <p className="text-3xl md:text-4xl lg:text-5xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</p>
+                )}
+                <p className="text-[10px] md:text-xs text-brand-ice/40 mt-2 uppercase tracking-widest font-bold">Consulte condições</p>
               </div>
 
               <ul className="space-y-3 md:space-y-4 mb-8 md:mb-12 flex-grow">

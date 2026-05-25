@@ -130,7 +130,6 @@ export default function Pricing() {
                 ) : (
                   <p className="text-3xl md:text-4xl lg:text-5xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</p>
                 )}
-                <p className="text-[10px] md:text-xs text-brand-ice/40 mt-2 uppercase tracking-widest font-bold">Consulte condições</p>
               </div>
 
               <ul className="space-y-3 md:space-y-4 mb-8 md:mb-12 flex-grow">

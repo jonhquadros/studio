@@ -23,7 +23,7 @@ const plans: Plan[] = [
     name: "Catálogo Online",
     badge: "ENTRADA",
     price: "R$ 297",
-    monthly: "+ R$ 97/mês",
+    monthly: "R$ 97/mês mensalidade",
     installment: "ou 3x de R$ 99 (implantação)",
     desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
     features: [
@@ -119,9 +119,11 @@ export default function Pricing() {
               <div className="mb-8 md:mb-10">
                 {plan.monthly ? (
                   <div className="space-y-1">
-                    <div className="flex items-baseline gap-1 flex-wrap">
+                    <div className="flex items-baseline gap-1.5 flex-wrap">
                       <span className="text-2xl md:text-4xl lg:text-5xl font-headline font-extrabold text-brand-gold tracking-tight">{plan.price}</span>
-                      <span className="text-sm md:text-xl text-brand-gold/80 font-bold">{plan.monthly}</span>
+                      <span className="text-xs md:text-lg text-brand-gold/80 font-bold uppercase tracking-tighter">
+                        {plan.monthly}
+                      </span>
                     </div>
                     {plan.installment && (
                       <p className="text-[10px] md:text-xs text-brand-ice/60 font-medium italic">{plan.installment}</p>

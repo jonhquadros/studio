@@ -38,7 +38,9 @@ const plans: Plan[] = [
   },
   {
     name: "Estrutura Premium",
-    price: "Sob consulta",
+    price: "R$ 397",
+    monthly: "mensalidade R$ 127",
+    installment: "ou 4x de R$ 99 (implantação)",
     desc: "A solução completa para quem quer dominar o mercado local.",
     features: [
       "Dashboard de Métricas Personalizadas",

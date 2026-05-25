@@ -55,7 +55,9 @@ const plans: Plan[] = [
   },
   {
     name: "Combo Growth",
-    price: "Vendas Máximas",
+    price: "R$ 497",
+    monthly: "mensalidade R$ 197",
+    installment: "ou 5x de R$ 99 (implantação)",
     desc: "Estrutura completa + Gestão de anúncios para explodir seus resultados.",
     features: [
       "Análise de concorrência",

@@ -83,16 +83,16 @@ export default function Hero() {
 
           <div className="grid grid-cols-3 gap-4 md:gap-12 mt-8 md:mt-12 pt-8 md:pt-10 border-t border-white/10 w-full max-w-3xl">
             <div className="text-center">
-              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">+150</p>
-              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Projetos</p>
+              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">+23</p>
+              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Clientes</p>
             </div>
             <div className="text-center">
-              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">+95%</p>
-              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Satisfeitos</p>
+              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">4.9</p>
+              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">★ Estrelas</p>
             </div>
             <div className="text-center">
-              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">24h</p>
-              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Suporte</p>
+              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">R$ 47k</p>
+              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Vendas Geradas</p>
             </div>
           </div>
         </motion.div>

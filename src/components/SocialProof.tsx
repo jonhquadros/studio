@@ -81,15 +81,15 @@ export default function SocialProof() {
         <div className="mt-20 flex flex-wrap justify-center gap-12 md:gap-24 opacity-50 grayscale hover:grayscale-0 transition-all">
           <div className="flex items-center gap-2">
              <CheckCircle2 className="text-brand-gold w-6 h-6" />
-             <span className="font-bold">+150 PROJETOS</span>
+             <span className="font-bold uppercase">+ 23 clientes</span>
           </div>
           <div className="flex items-center gap-2">
              <CheckCircle2 className="text-brand-gold w-6 h-6" />
-             <span className="font-bold">+R$ 100K GERADOS</span>
+             <span className="font-bold uppercase">R$ 47 mil em vendas geradas</span>
           </div>
           <div className="flex items-center gap-2">
              <CheckCircle2 className="text-brand-gold w-6 h-6" />
-             <span className="font-bold">95% SATISFAÇÃO</span>
+             <span className="font-bold uppercase">4,9 ★ de avaliação (18 clientes)</span>
           </div>
         </div>
       </div>

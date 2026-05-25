@@ -28,7 +28,6 @@ const plans: Plan[] = [
     desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
     features: [
       "Catálogo interativo",
-      "Categorias ilimitadas",
       "Hospedagem inclusa",
       "Link direto WhatsApp",
       "Painel de controle básico",

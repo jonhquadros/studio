@@ -2,7 +2,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CheckCircle2, ChevronRight } from "lucide-react";
+import { CheckCircle2, ChevronRight, Users, Star, TrendingUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WHATSAPP_LINK } from "@/lib/constants";
 import Image from "next/image";
@@ -81,19 +81,30 @@ export default function Hero() {
             </Button>
           </div>
 
-          <div className="grid grid-cols-3 gap-4 md:gap-12 mt-8 md:mt-12 pt-8 md:pt-10 border-t border-white/10 w-full max-w-3xl">
-            <div className="text-center">
-              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">+23</p>
-              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Clientes</p>
-            </div>
-            <div className="text-center">
-              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">4.9</p>
-              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">★ Estrelas</p>
-            </div>
-            <div className="text-center">
-              <p className="text-xl md:text-4xl lg:text-5xl font-headline font-black text-brand-gold">R$ 47k</p>
-              <p className="text-[8px] md:text-xs text-brand-ice/50 uppercase tracking-widest font-bold">Vendas Geradas</p>
-            </div>
+          <div className="grid grid-cols-3 gap-3 md:gap-8 mt-12 md:mt-20 w-full max-w-4xl">
+            {[
+              { label: "Clientes Ativos", value: "+23", icon: <Users className="w-4 h-4 text-brand-gold" /> },
+              { label: "Avaliação Média", value: "4.9", icon: <Star className="w-4 h-4 text-brand-gold fill-brand-gold" /> },
+              { label: "Vendas Geradas", value: "R$ 47k", icon: <TrendingUp className="w-4 h-4 text-brand-gold" /> },
+            ].map((stat, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.5 + i * 0.1 }}
+                className="glass p-3 md:p-8 rounded-xl md:rounded-3xl border-brand-gold/10 hover:border-brand-gold/30 transition-all gold-glow text-center group"
+              >
+                <div className="flex justify-center mb-2 md:mb-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                  {stat.icon}
+                </div>
+                <p className="text-lg md:text-4xl lg:text-5xl font-headline font-black text-brand-gold mb-1 md:mb-2 group-hover:scale-110 transition-transform">
+                  {stat.value}
+                </p>
+                <p className="text-[7px] md:text-xs text-brand-ice/40 uppercase tracking-widest font-bold leading-tight">
+                  {stat.label}
+                </p>
+              </motion.div>
+            ))}
           </div>
         </motion.div>
       </div>

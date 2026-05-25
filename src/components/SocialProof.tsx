@@ -2,7 +2,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Star, Quote, CheckCircle2 } from "lucide-react";
+import { Star, Quote, CheckCircle2, TrendingUp, Users } from "lucide-react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
@@ -42,7 +42,7 @@ export default function SocialProof() {
           <p className="text-brand-ice/60">Especialistas em soluções digitais focadas em crescimento real para negócios locais.</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-8 mb-20">
           {testimonials.map((t, idx) => (
             <motion.div
               key={idx}
@@ -78,19 +78,44 @@ export default function SocialProof() {
           ))}
         </div>
 
-        <div className="mt-20 flex flex-wrap justify-center gap-12 md:gap-24 opacity-50 grayscale hover:grayscale-0 transition-all">
-          <div className="flex items-center gap-2">
-             <CheckCircle2 className="text-brand-gold w-6 h-6" />
-             <span className="font-bold uppercase">+ 23 clientes</span>
-          </div>
-          <div className="flex items-center gap-2">
-             <CheckCircle2 className="text-brand-gold w-6 h-6" />
-             <span className="font-bold uppercase">R$ 47 mil em vendas geradas</span>
-          </div>
-          <div className="flex items-center gap-2">
-             <CheckCircle2 className="text-brand-gold w-6 h-6" />
-             <span className="font-bold uppercase">4,9 ★ de avaliação (18 clientes)</span>
-          </div>
+        {/* Stats Highlight Bar */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            className="glass p-8 rounded-2xl border-brand-gold/20 flex flex-col items-center text-center group hover:border-brand-gold/50 transition-all gold-glow"
+          >
+            <Users className="w-8 h-8 text-brand-gold mb-4 group-hover:scale-110 transition-transform" />
+            <p className="text-3xl font-headline font-black text-white mb-1">+ 23</p>
+            <p className="text-brand-gold font-bold uppercase tracking-widest text-[10px]">Clientes Ativos</p>
+          </motion.div>
+
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="glass p-8 rounded-2xl border-brand-gold/20 flex flex-col items-center text-center group hover:border-brand-gold/50 transition-all gold-glow"
+          >
+            <TrendingUp className="w-8 h-8 text-brand-gold mb-4 group-hover:scale-110 transition-transform" />
+            <p className="text-3xl font-headline font-black text-white mb-1">R$ 47 mil</p>
+            <p className="text-brand-gold font-bold uppercase tracking-widest text-[10px]">Vendas Geradas</p>
+          </motion.div>
+
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            className="glass p-8 rounded-2xl border-brand-gold/20 flex flex-col items-center text-center group hover:border-brand-gold/50 transition-all gold-glow"
+          >
+            <div className="flex gap-1 mb-4">
+              {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-brand-gold text-brand-gold" />)}
+            </div>
+            <p className="text-3xl font-headline font-black text-white mb-1">4.9/5</p>
+            <p className="text-brand-gold font-bold uppercase tracking-widest text-[10px]">Avaliação (18 Clientes)</p>
+          </motion.div>
         </div>
       </div>
     </section>

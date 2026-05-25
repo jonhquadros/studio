@@ -23,7 +23,7 @@ const plans: Plan[] = [
     name: "Catálogo Online",
     badge: "ENTRADA",
     price: "R$ 297",
-    monthly: "R$ 97/mês mensalidade",
+    monthly: "mensalidade R$ 97",
     installment: "ou 3x de R$ 99 (implantação)",
     desc: "Perfeito para quem está começando e quer organizar as vendas no WhatsApp.",
     features: [
